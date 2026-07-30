@@ -2,6 +2,8 @@ from pathlib import Path
 import re
 import subprocess
 
+import utils.transport
+import utils.session
 root = Path(__file__).resolve().parent
 out = subprocess.check_output(['git', 'status', '--short'], cwd=str(root), text=True)
 files = []
